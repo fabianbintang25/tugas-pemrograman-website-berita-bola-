@@ -1,0 +1,12 @@
+{
+  "name": "berita-bola",
+  "version": "1.0.0",
+  "description": "Web berita sepak bola - tugas akhir pemrograman web",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

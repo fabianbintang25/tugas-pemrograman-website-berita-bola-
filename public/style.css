@@ -1,0 +1,178 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f4f3;
+  color: #222;
+  line-height: 1.5;
+}
+
+header {
+  background-color: #1b5e3a;
+  color: white;
+  text-align: center;
+  padding: 25px 10px;
+}
+
+header p {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+.cari {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.cari input {
+  flex: 1;
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+.cari button {
+  padding: 10px 20px;
+  background-color: #1b5e3a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.cari button:hover {
+  background-color: #14472b;
+}
+
+#pesan {
+  text-align: center;
+  margin: 20px 0;
+  color: #555;
+}
+
+.daftar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.kartu {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.kartu img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.kartu .isi {
+  padding: 12px;
+}
+
+.kartu h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.kartu .sumber {
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 8px;
+}
+
+.kartu .deskripsi {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.kartu a {
+  display: inline-block;
+  background-color: #1b5e3a;
+  color: white;
+  padding: 6px 12px;
+  font-size: 13px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.kembali {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: #1b5e3a;
+  text-decoration: none;
+}
+
+.detail {
+  background-color: white;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.detail h2 {
+  margin-bottom: 8px;
+}
+
+.detail .info {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+.detail img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.detail p {
+  margin-bottom: 15px;
+}
+
+.detail a.tombol {
+  display: inline-block;
+  background-color: #1b5e3a;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+  color: #666;
+}
+
+/* tampilan hp */
+@media (max-width: 800px) {
+  .daftar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .daftar {
+    grid-template-columns: 1fr;
+  }
+}

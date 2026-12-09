@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Berita Bola</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Berita Bola</h1>
+    <p>Kabar terbaru dunia sepak bola</p>
+  </header>
+
+  <div class="container">
+
+    <!-- pencarian -->
+    <div class="cari">
+      <input type="text" id="inputCari" placeholder="Cari berita, contoh: Messi">
+      <button id="tombolCari">Cari</button>
+    </div>
+
+    <!-- pesan loading / error -->
+    <p id="pesan"></p>
+
+    <!-- daftar berita -->
+    <div id="daftarBerita" class="daftar"></div>
+
+  </div>
+
+  <footer>
+    <p>Tugas Akhir Pemrograman Web | Data dari NewsAPI.org</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
